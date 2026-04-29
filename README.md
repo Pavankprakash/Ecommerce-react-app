@@ -1,16 +1,74 @@
-# React + Vite
+# Ecommerce React Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Overview
 
-Currently, two official plugins are available:
+This project is a modern ecommerce web application built using React. It allows users to browse products view detailed information and manage items in a shopping cart. The application is designed with a clean user interface and focuses on core ecommerce functionality suitable for learning and demonstration purposes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Features
 
-## React Compiler
+# Home Page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Displays a list of products with images titles categories and prices
+Includes a responsive layout for better user experience
 
-## Expanding the ESLint configuration
+# Product Detail Page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Shows detailed information of a selected product
+Includes product images description price and category
+Dynamic routing using product id
+
+# Cart Page
+
+Displays selected products
+Shows product details quantity and basic order summary
+Structured layout for future enhancements
+
+# Navigation
+
+Seamless navigation using React Router
+No page reloads between routes
+
+# Tech Stack
+
+# Frontend
+
+React JS
+JavaScript
+HTML CSS
+
+# Libraries and Tools
+
+React Router DOM
+Axios
+Bootstrap
+
+# Project Structure
+
+src
+Components reusable UI components
+Pages main pages like Home Product Cart
+Assets images and static files
+
+# Installation and Setup
+
+Clone the repository
+Navigate to the project folder
+Install dependencies using npm install
+Start the development server using npm run dev
+
+# Usage
+
+Open the application in your browser
+Browse products on the home page
+Click on a product to view details
+Navigate to cart page to view selected items
+
+# Future Enhancements
+
+Add to cart functionality with global state
+Remove items from cart
+User authentication
+Payment integration
+Backend integration with database
+
+
